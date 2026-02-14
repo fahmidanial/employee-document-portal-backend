@@ -18,19 +18,17 @@ This backend centralizes document management with secure APIs, controlled access
 - **Framework:** Laravel 12
 - **Authentication:** Laravel Sanctum
 - **Database:** PostgreSQL
-- **Data Seeding:** Faker-based seed data
-- **Server:** Laravel Herd or `php artisan serve`
+- **Data Seeding:** Custom localized data using [Faker](https://fakerphp.org/).
+- **Dummy Files:** Dummy files are stored in the `storage/app/public` directory. You can use [File Examples](https://file-examples.com/) to generate dummy files.
+- **Server:** Recommended to use [Laravel Herd](https://herd.laravel.com/).
 
 ### 📦 Setup & Installation
-1. `composer install`
-2. `cp .env.example .env`
-3. Configure database and app environment in `.env`
-4. `php artisan key:generate`
-5. `php artisan migrate --seed`
-6. Start API server:
-   ```bash
-   php artisan serve
-   ```
+1. `cd backend`
+2. `composer install`
+3. `cp .env.example .env` (Configure your database)
+4. `php artisan migrate --seed`
+5. `php artisan key:generate`
+5. Serve using Laravel Herd or `php artisan serve`.
 
 ### 🛣️ API Endpoints
 
